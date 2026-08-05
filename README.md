@@ -6,7 +6,7 @@
 
 I build sites and web apps with advanced tools and only the code that's needed — faster pages and fewer weak spots to defend. I handle everything myself, from design to going live: you know who writes the code, what you're paying for and why.
 
-**→ [domenicocolonna.it](https://domenicocolonna.it)**
+**→ [domenicocolonna.it](https://domenicocolonna.it/?r=5)**
 
 ## What I build
 
